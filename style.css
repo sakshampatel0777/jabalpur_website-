@@ -1,0 +1,60 @@
+#h1{
+    color: blue;
+}
+.lio{
+     color: rgb(21, 24, 24);
+    font-size: 50px;
+    text-decoration: underline;
+ text-shadow: 2px 2px 4px white;
+     
+}
+.two{
+     color: rgb(130, 156, 205);
+    font-size: 30px;
+
+}
+.sak{
+    color: black;
+    font-size: 20px;
+}
+.saa{
+     color: darkslategray;
+    font-size: 20px;
+ text-shadow: 2px 2px 4px white;
+font-weight: bold;
+}
+.system{
+      color: rgba(27, 109, 112, 0.808);
+     font-size: 50px;
+ text-shadow: 2px 2px 4px white;
+     text-decoration: underline;
+text-align: center;
+}
+
+.two{
+    color: rgba(0, 0, 0, 0.771);
+    font-size: 50px;
+   
+
+ text-shadow: 2px 2px 4px white;
+}
+.three
+{
+    color: white;
+    font-size: 50px;
+     text-decoration: underline;
+     text-align: center;
+ text-shadow: 2px 2px 4px white;
+
+}
+
+body{
+    background-color: rgba(0, 0, 0, 0.277);
+    
+}
+
+video{
+    width: 50%;
+    height: 50%;
+    background-color: blue;
+}
